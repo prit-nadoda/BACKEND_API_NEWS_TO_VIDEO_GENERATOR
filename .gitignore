@@ -6,9 +6,9 @@
 /dist
 
 # Environment variables
-.env
 node_modules
 config.env
 
 # Configurations
 /config/config.env
+config.bat
